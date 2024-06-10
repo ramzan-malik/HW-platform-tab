@@ -1,0 +1,143 @@
+{
+  "uid" : "101f1d31b6bf7b6f",
+  "name" : "test_my_support",
+  "fullName" : "testcases.testcases_IU_side.testcases_regression_IU_side.test_regression_complete_flow.TestRegressionSignUp#test_my_support",
+  "historyId" : "6b5f6879d76354a0ed6908c06d3e664c",
+  "time" : {
+    "start" : 1717274035193,
+    "stop" : 1717274137592,
+    "duration" : 102399
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "beforeStages" : [ {
+    "name" : "my_setup",
+    "time" : {
+      "start" : 1717273118564,
+      "stop" : 1717273127960,
+      "duration" : 9396
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "hasContent" : false
+  } ],
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "tag",
+    "value" : "@pytest.mark.usefixtures('my_setup')"
+  }, {
+    "name" : "parentSuite",
+    "value" : "testcases.testcases_IU_side.testcases_regression_IU_side"
+  }, {
+    "name" : "suite",
+    "value" : "test_regression_complete_flow"
+  }, {
+    "name" : "subSuite",
+    "value" : "TestRegressionSignUp"
+  }, {
+    "name" : "host",
+    "value" : "macs-MacBook-Pro-2.local"
+  }, {
+    "name" : "thread",
+    "value" : "11432-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "testcases.testcases_IU_side.testcases_regression_IU_side.test_regression_complete_flow"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ {
+      "uid" : "c79323b027c57d2",
+      "status" : "broken",
+      "statusDetails" : "selenium.common.exceptions.WebDriverException: Message: disconnected: not connected to DevTools\n  (failed to check if window was closed: disconnected: not connected to DevTools)\n  (Session info: chrome=125.0.6422.113)\nStacktrace:\n0   chromedriver                        0x0000000101aae6b8 chromedriver + 6149816\n1   chromedriver                        0x0000000101aa5cda chromedriver + 6114522\n2   chromedriver                        0x0000000101532d5c chromedriver + 400732\n3   chromedriver                        0x0000000101518646 chromedriver + 292422\n4   chromedriver                        0x0000000101518533 chromedriver + 292147\n5   chromedriver                        0x0000000101535172 chromedriver + 409970\n6   chromedriver                        0x00000001015c1abb chromedriver + 985787\n7   chromedriver                        0x00000001015a2a53 chromedriver + 858707\n8   chromedriver                        0x00000001015726d5 chromedriver + 661205\n9   chromedriver                        0x0000000101572f6e chromedriver + 663406\n10  chromedriver                        0x0000000101a6fcf0 chromedriver + 5893360\n11  chromedriver                        0x0000000101a754bc chromedriver + 5915836\n12  chromedriver                        0x0000000101a518b4 chromedriver + 5769396\n13  chromedriver                        0x0000000101a75f89 chromedriver + 5918601\n14  chromedriver                        0x0000000101a42ec4 chromedriver + 5709508\n15  chromedriver                        0x0000000101a96008 chromedriver + 6049800\n16  chromedriver                        0x0000000101a961c7 chromedriver + 6050247\n17  chromedriver                        0x0000000101aa588e chromedriver + 6113422\n18  libsystem_pthread.dylib             0x00007ff805d8618b _pthread_start + 99\n19  libsystem_pthread.dylib             0x00007ff805d81ae3 thread_start + 15",
+      "time" : {
+        "start" : 1717262434378,
+        "stop" : 1717262436381,
+        "duration" : 2003
+      }
+    }, {
+      "uid" : "bee3cd6b74d28fce",
+      "status" : "broken",
+      "statusDetails" : "selenium.common.exceptions.MoveTargetOutOfBoundsException: Message: move target out of bounds\n  (Session info: chrome=125.0.6422.113)\nStacktrace:\n0   chromedriver                        0x00000001096a76b8 chromedriver + 6149816\n1   chromedriver                        0x000000010969ecda chromedriver + 6114522\n2   chromedriver                        0x000000010912bb91 chromedriver + 400273\n3   chromedriver                        0x00000001091c4134 chromedriver + 1024308\n4   chromedriver                        0x000000010919bcb2 chromedriver + 859314\n5   chromedriver                        0x00000001091bb0db chromedriver + 987355\n6   chromedriver                        0x000000010919ba53 chromedriver + 858707\n7   chromedriver                        0x000000010916b6d5 chromedriver + 661205\n8   chromedriver                        0x000000010916bf6e chromedriver + 663406\n9   chromedriver                        0x0000000109668cf0 chromedriver + 5893360\n10  chromedriver                        0x000000010966e4bc chromedriver + 5915836\n11  chromedriver                        0x000000010964a8b4 chromedriver + 5769396\n12  chromedriver                        0x000000010966ef89 chromedriver + 5918601\n13  chromedriver                        0x000000010963bec4 chromedriver + 5709508\n14  chromedriver                        0x000000010968f008 chromedriver + 6049800\n15  chromedriver                        0x000000010968f1c7 chromedriver + 6050247\n16  chromedriver                        0x000000010969e88e chromedriver + 6113422\n17  libsystem_pthread.dylib             0x00007ff805d8618b _pthread_start + 99\n18  libsystem_pthread.dylib             0x00007ff805d81ae3 thread_start + 15",
+      "time" : {
+        "start" : 1717258898112,
+        "stop" : 1717258902313,
+        "duration" : 4201
+      }
+    }, {
+      "uid" : "557b568e73319590",
+      "status" : "broken",
+      "statusDetails" : "selenium.common.exceptions.WebDriverException: Message: disconnected: not connected to DevTools\n  (failed to check if window was closed: disconnected: not connected to DevTools)\n  (Session info: chrome=125.0.6422.113)\nStacktrace:\n0   chromedriver                        0x000000010212b6b8 chromedriver + 6149816\n1   chromedriver                        0x0000000102122cda chromedriver + 6114522\n2   chromedriver                        0x0000000101bafd5c chromedriver + 400732\n3   chromedriver                        0x0000000101b95646 chromedriver + 292422\n4   chromedriver                        0x0000000101b95533 chromedriver + 292147\n5   chromedriver                        0x0000000101bb2172 chromedriver + 409970\n6   chromedriver                        0x0000000101c3eabb chromedriver + 985787\n7   chromedriver                        0x0000000101c1fa53 chromedriver + 858707\n8   chromedriver                        0x0000000101bef6d5 chromedriver + 661205\n9   chromedriver                        0x0000000101beff6e chromedriver + 663406\n10  chromedriver                        0x00000001020eccf0 chromedriver + 5893360\n11  chromedriver                        0x00000001020f24bc chromedriver + 5915836\n12  chromedriver                        0x00000001020ce8b4 chromedriver + 5769396\n13  chromedriver                        0x00000001020f2f89 chromedriver + 5918601\n14  chromedriver                        0x00000001020bfec4 chromedriver + 5709508\n15  chromedriver                        0x0000000102113008 chromedriver + 6049800\n16  chromedriver                        0x00000001021131c7 chromedriver + 6050247\n17  chromedriver                        0x000000010212288e chromedriver + 6113422\n18  libsystem_pthread.dylib             0x00007ff805d8618b _pthread_start + 99\n19  libsystem_pthread.dylib             0x00007ff805d81ae3 thread_start + 15",
+      "time" : {
+        "start" : 1717258147389,
+        "stop" : 1717258149399,
+        "duration" : 2010
+      }
+    }, {
+      "uid" : "7d1aea67aca63867",
+      "status" : "broken",
+      "statusDetails" : "selenium.common.exceptions.MoveTargetOutOfBoundsException: Message: move target out of bounds\n  (Session info: chrome=125.0.6422.112)\nStacktrace:\n0   chromedriver                        0x00000001057976c8 chromedriver + 6149832\n1   chromedriver                        0x000000010578ecea chromedriver + 6114538\n2   chromedriver                        0x000000010521bb91 chromedriver + 400273\n3   chromedriver                        0x00000001052b4134 chromedriver + 1024308\n4   chromedriver                        0x000000010528bcb2 chromedriver + 859314\n5   chromedriver                        0x00000001052ab0db chromedriver + 987355\n6   chromedriver                        0x000000010528ba53 chromedriver + 858707\n7   chromedriver                        0x000000010525b6d5 chromedriver + 661205\n8   chromedriver                        0x000000010525bf6e chromedriver + 663406\n9   chromedriver                        0x0000000105758d00 chromedriver + 5893376\n10  chromedriver                        0x000000010575e4cc chromedriver + 5915852\n11  chromedriver                        0x000000010573a8c4 chromedriver + 5769412\n12  chromedriver                        0x000000010575ef99 chromedriver + 5918617\n13  chromedriver                        0x000000010572bed4 chromedriver + 5709524\n14  chromedriver                        0x000000010577f018 chromedriver + 6049816\n15  chromedriver                        0x000000010577f1d7 chromedriver + 6050263\n16  chromedriver                        0x000000010578e89e chromedriver + 6113438\n17  libsystem_pthread.dylib             0x00007ff80f6ff18b _pthread_start + 99\n18  libsystem_pthread.dylib             0x00007ff80f6faae3 thread_start + 15",
+      "time" : {
+        "start" : 1716915002365,
+        "stop" : 1716915006416,
+        "duration" : 4051
+      }
+    }, {
+      "uid" : "6a43134f55e7286f",
+      "status" : "passed",
+      "time" : {
+        "start" : 1716245294628,
+        "stop" : 1716245396837,
+        "duration" : 102209
+      }
+    }, {
+      "uid" : "b408ccc6d34b3200",
+      "status" : "passed",
+      "time" : {
+        "start" : 1716242616766,
+        "stop" : 1716242718808,
+        "duration" : 102042
+      }
+    }, {
+      "uid" : "5a1d228f5e5d988d",
+      "status" : "passed",
+      "time" : {
+        "start" : 1716241323617,
+        "stop" : 1716241426413,
+        "duration" : 102796
+      }
+    }, {
+      "uid" : "fae0473edf46b580",
+      "status" : "broken",
+      "statusDetails" : "selenium.common.exceptions.ElementClickInterceptedException: Message: element click intercepted: Element <span data-v-f1db5f9e=\"\" aria-label=\"Menu icon\" role=\"img\" class=\"material-design-icon menu-icon\">...</span> is not clickable at point (31, 26). Other element would receive the click: <div data-v-9afab6b4=\"\" class=\"modal-wrapper\">...</div>\n  (Session info: chrome=124.0.6367.209)\nStacktrace:\n0   chromedriver                        0x0000000103990a78 chromedriver + 5216888\n1   chromedriver                        0x00000001039886b3 chromedriver + 5183155\n2   chromedriver                        0x00000001034fa527 chromedriver + 406823\n3   chromedriver                        0x000000010354ccf3 chromedriver + 744691\n4   chromedriver                        0x000000010354abc2 chromedriver + 736194\n5   chromedriver                        0x00000001035485f7 chromedriver + 726519\n6   chromedriver                        0x00000001035479c4 chromedriver + 723396\n7   chromedriver                        0x000000010353b009 chromedriver + 671753\n8   chromedriver                        0x0000000103568702 chromedriver + 857858\n9   chromedriver                        0x000000010353a998 chromedriver + 670104\n10  chromedriver                        0x00000001035688be chromedriver + 858302\n11  chromedriver                        0x00000001035876bf chromedriver + 984767\n12  chromedriver                        0x00000001035684a3 chromedriver + 857251\n13  chromedriver                        0x0000000103538fe3 chromedriver + 663523\n14  chromedriver                        0x000000010353992e chromedriver + 665902\n15  chromedriver                        0x000000010394e990 chromedriver + 4946320\n16  chromedriver                        0x0000000103954a44 chromedriver + 4971076\n17  chromedriver                        0x000000010392f48e chromedriver + 4818062\n18  chromedriver                        0x0000000103955559 chromedriver + 4973913\n19  chromedriver                        0x000000010391f714 chromedriver + 4753172\n20  chromedriver                        0x0000000103977c08 chromedriver + 5114888\n21  chromedriver                        0x0000000103977dc7 chromedriver + 5115335\n22  chromedriver                        0x00000001039882d3 chromedriver + 5182163\n23  libsystem_pthread.dylib             0x00007ff815cbc18b _pthread_start + 99\n24  libsystem_pthread.dylib             0x00007ff815cb7ae3 thread_start + 15",
+      "time" : {
+        "start" : 1716239390290,
+        "stop" : 1716239393335,
+        "duration" : 3045
+      }
+    } ],
+    "categories" : [ ],
+    "tags" : [ "@pytest.mark.usefixtures('my_setup')" ]
+  },
+  "source" : "101f1d31b6bf7b6f.json",
+  "parameterValues" : [ ]
+}

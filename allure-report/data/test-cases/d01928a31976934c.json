@@ -1,0 +1,74 @@
+{
+  "uid" : "d01928a31976934c",
+  "name" : "test_my_cards",
+  "fullName" : "testcases.testcases_IU_side.testcases_regression_IU_side.test_regression_complete_flow.TestRegressionSignUp#test_my_cards",
+  "historyId" : "181c46a3be2df39e2d565d136c2c8318",
+  "time" : {
+    "start" : 1716240090498,
+    "stop" : 1716240098638,
+    "duration" : 8140
+  },
+  "status" : "broken",
+  "statusMessage" : "selenium.common.exceptions.ElementClickInterceptedException: Message: element click intercepted: Element <a data-v-b6ed22d0=\"\" href=\"/iu/profile/payment\" class=\"d-block invisible-border text-decoration-none cursor-pointer py-1 my-1 col-6\">...</a> is not clickable at point (568, 0). Other element would receive the click: <nav data-v-f1db5f9e=\"\" class=\"navbar navbar-white nav-outer bg-white shadow-sm\">...</nav>\n  (Session info: chrome=124.0.6367.209)\nStacktrace:\n0   chromedriver                        0x000000010c86ca78 chromedriver + 5216888\n1   chromedriver                        0x000000010c8646b3 chromedriver + 5183155\n2   chromedriver                        0x000000010c3d6527 chromedriver + 406823\n3   chromedriver                        0x000000010c428cf3 chromedriver + 744691\n4   chromedriver                        0x000000010c426bc2 chromedriver + 736194\n5   chromedriver                        0x000000010c4245f7 chromedriver + 726519\n6   chromedriver                        0x000000010c4239c4 chromedriver + 723396\n7   chromedriver                        0x000000010c417009 chromedriver + 671753\n8   chromedriver                        0x000000010c444702 chromedriver + 857858\n9   chromedriver                        0x000000010c416998 chromedriver + 670104\n10  chromedriver                        0x000000010c4448be chromedriver + 858302\n11  chromedriver                        0x000000010c4636bf chromedriver + 984767\n12  chromedriver                        0x000000010c4444a3 chromedriver + 857251\n13  chromedriver                        0x000000010c414fe3 chromedriver + 663523\n14  chromedriver                        0x000000010c41592e chromedriver + 665902\n15  chromedriver                        0x000000010c82a990 chromedriver + 4946320\n16  chromedriver                        0x000000010c830a44 chromedriver + 4971076\n17  chromedriver                        0x000000010c80b48e chromedriver + 4818062\n18  chromedriver                        0x000000010c831559 chromedriver + 4973913\n19  chromedriver                        0x000000010c7fb714 chromedriver + 4753172\n20  chromedriver                        0x000000010c853c08 chromedriver + 5114888\n21  chromedriver                        0x000000010c853dc7 chromedriver + 5115335\n22  chromedriver                        0x000000010c8642d3 chromedriver + 5182163\n23  libsystem_pthread.dylib             0x00007ff815cbc18b _pthread_start + 99\n24  libsystem_pthread.dylib             0x00007ff815cb7ae3 thread_start + 15",
+  "statusTrace" : "self = <testcases.testcases_IU_side.testcases_regression_IU_side.test_regression_complete_flow.TestRegressionSignUp object at 0x10c7d2ad0>\n\n    def test_my_cards(self):\n        print(\"Testing Credit Cards Functionality\")\n        mycards = TestRegressionCards(self.driver)\n>       mycards.test_regression_cards()\n\ntestcases/testcases_IU_side/testcases_regression_IU_side/test_regression_complete_flow.py:140: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\ntestcases/testcases_IU_side/testcases_regression_IU_side/test_regression_cards.py:34: in test_regression_cards\n    all_menu.cards_profile().click()\nvenv/lib/python3.11/site-packages/selenium/webdriver/remote/webelement.py:94: in click\n    self._execute(Command.CLICK_ELEMENT)\nvenv/lib/python3.11/site-packages/selenium/webdriver/remote/webelement.py:395: in _execute\n    return self._parent.execute(command, params)\nvenv/lib/python3.11/site-packages/selenium/webdriver/remote/webdriver.py:347: in execute\n    self.error_handler.check_response(response)\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\n\nself = <selenium.webdriver.remote.errorhandler.ErrorHandler object at 0x10c742e50>\nresponse = {'status': 400, 'value': '{\"value\":{\"error\":\"element click intercepted\",\"message\":\"element click intercepted: Element ...7ff815cbc18b _pthread_start + 99\\\\n24  libsystem_pthread.dylib             0x00007ff815cb7ae3 thread_start + 15\\\\n\"}}'}\n\n    def check_response(self, response: Dict[str, Any]) -> None:\n        \"\"\"Checks that a JSON response from the WebDriver does not have an\n        error.\n    \n        :Args:\n         - response - The JSON response from the WebDriver server as a dictionary\n           object.\n    \n        :Raises: If the response contains an error message.\n        \"\"\"\n        status = response.get(\"status\", None)\n        if not status or status == ErrorCode.SUCCESS:\n            return\n        value = None\n        message = response.get(\"message\", \"\")\n        screen: str = response.get(\"screen\", \"\")\n        stacktrace = None\n        if isinstance(status, int):\n            value_json = response.get(\"value\", None)\n            if value_json and isinstance(value_json, str):\n                import json\n    \n                try:\n                    value = json.loads(value_json)\n                    if len(value) == 1:\n                        value = value[\"value\"]\n                    status = value.get(\"error\", None)\n                    if not status:\n                        status = value.get(\"status\", ErrorCode.UNKNOWN_ERROR)\n                        message = value.get(\"value\") or value.get(\"message\")\n                        if not isinstance(message, str):\n                            value = message\n                            message = message.get(\"message\")\n                    else:\n                        message = value.get(\"message\", None)\n                except ValueError:\n                    pass\n    \n        exception_class: Type[WebDriverException]\n        e = ErrorCode()\n        error_codes = [item for item in dir(e) if not item.startswith(\"__\")]\n        for error_code in error_codes:\n            error_info = getattr(ErrorCode, error_code)\n            if isinstance(error_info, list) and status in error_info:\n                exception_class = getattr(ExceptionMapping, error_code, WebDriverException)\n                break\n        else:\n            exception_class = WebDriverException\n    \n        if not value:\n            value = response[\"value\"]\n        if isinstance(value, str):\n            raise exception_class(value)\n        if message == \"\" and \"message\" in value:\n            message = value[\"message\"]\n    \n        screen = None  # type: ignore[assignment]\n        if \"screen\" in value:\n            screen = value[\"screen\"]\n    \n        stacktrace = None\n        st_value = value.get(\"stackTrace\") or value.get(\"stacktrace\")\n        if st_value:\n            if isinstance(st_value, str):\n                stacktrace = st_value.split(\"\\n\")\n            else:\n                stacktrace = []\n                try:\n                    for frame in st_value:\n                        line = frame.get(\"lineNumber\", \"\")\n                        file = frame.get(\"fileName\", \"<anonymous>\")\n                        if line:\n                            file = f\"{file}:{line}\"\n                        meth = frame.get(\"methodName\", \"<anonymous>\")\n                        if \"className\" in frame:\n                            meth = f\"{frame['className']}.{meth}\"\n                        msg = \"    at %s (%s)\"\n                        msg = msg % (meth, file)\n                        stacktrace.append(msg)\n                except TypeError:\n                    pass\n        if exception_class == UnexpectedAlertPresentException:\n            alert_text = None\n            if \"data\" in value:\n                alert_text = value[\"data\"].get(\"text\")\n            elif \"alert\" in value:\n                alert_text = value[\"alert\"].get(\"text\")\n            raise exception_class(message, screen, stacktrace, alert_text)  # type: ignore[call-arg]  # mypy is not smart enough here\n>       raise exception_class(message, screen, stacktrace)\nE       selenium.common.exceptions.ElementClickInterceptedException: Message: element click intercepted: Element <a data-v-b6ed22d0=\"\" href=\"/iu/profile/payment\" class=\"d-block invisible-border text-decoration-none cursor-pointer py-1 my-1 col-6\">...</a> is not clickable at point (568, 0). Other element would receive the click: <nav data-v-f1db5f9e=\"\" class=\"navbar navbar-white nav-outer bg-white shadow-sm\">...</nav>\nE         (Session info: chrome=124.0.6367.209)\nE       Stacktrace:\nE       0   chromedriver                        0x000000010c86ca78 chromedriver + 5216888\nE       1   chromedriver                        0x000000010c8646b3 chromedriver + 5183155\nE       2   chromedriver                        0x000000010c3d6527 chromedriver + 406823\nE       3   chromedriver                        0x000000010c428cf3 chromedriver + 744691\nE       4   chromedriver                        0x000000010c426bc2 chromedriver + 736194\nE       5   chromedriver                        0x000000010c4245f7 chromedriver + 726519\nE       6   chromedriver                        0x000000010c4239c4 chromedriver + 723396\nE       7   chromedriver                        0x000000010c417009 chromedriver + 671753\nE       8   chromedriver                        0x000000010c444702 chromedriver + 857858\nE       9   chromedriver                        0x000000010c416998 chromedriver + 670104\nE       10  chromedriver                        0x000000010c4448be chromedriver + 858302\nE       11  chromedriver                        0x000000010c4636bf chromedriver + 984767\nE       12  chromedriver                        0x000000010c4444a3 chromedriver + 857251\nE       13  chromedriver                        0x000000010c414fe3 chromedriver + 663523\nE       14  chromedriver                        0x000000010c41592e chromedriver + 665902\nE       15  chromedriver                        0x000000010c82a990 chromedriver + 4946320\nE       16  chromedriver                        0x000000010c830a44 chromedriver + 4971076\nE       17  chromedriver                        0x000000010c80b48e chromedriver + 4818062\nE       18  chromedriver                        0x000000010c831559 chromedriver + 4973913\nE       19  chromedriver                        0x000000010c7fb714 chromedriver + 4753172\nE       20  chromedriver                        0x000000010c853c08 chromedriver + 5114888\nE       21  chromedriver                        0x000000010c853dc7 chromedriver + 5115335\nE       22  chromedriver                        0x000000010c8642d3 chromedriver + 5182163\nE       23  libsystem_pthread.dylib             0x00007ff815cbc18b _pthread_start + 99\nE       24  libsystem_pthread.dylib             0x00007ff815cb7ae3 thread_start + 15\n\nvenv/lib/python3.11/site-packages/selenium/webdriver/remote/errorhandler.py:229: ElementClickInterceptedException",
+  "flaky" : false,
+  "newFailed" : false,
+  "beforeStages" : [ {
+    "name" : "my_setup",
+    "time" : {
+      "start" : 1716239831329,
+      "stop" : 1716239840059,
+      "duration" : 8730
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "hasContent" : false
+  } ],
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "tag",
+    "value" : "@pytest.mark.usefixtures('my_setup')"
+  }, {
+    "name" : "parentSuite",
+    "value" : "testcases.testcases_IU_side.testcases_regression_IU_side"
+  }, {
+    "name" : "suite",
+    "value" : "test_regression_complete_flow"
+  }, {
+    "name" : "subSuite",
+    "value" : "TestRegressionSignUp"
+  }, {
+    "name" : "host",
+    "value" : "macs-MacBook-Pro-2.local"
+  }, {
+    "name" : "thread",
+    "value" : "12882-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "testcases.testcases_IU_side.testcases_regression_IU_side.test_regression_complete_flow"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : true,
+  "retry" : true,
+  "extra" : {
+    "categories" : [ ],
+    "tags" : [ "@pytest.mark.usefixtures('my_setup')" ]
+  },
+  "source" : "d01928a31976934c.json",
+  "parameterValues" : [ ]
+}

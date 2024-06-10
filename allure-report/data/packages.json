@@ -1,0 +1,660 @@
+{
+  "uid" : "83edc06c07f9ae9e47eb6dd1b683e4e2",
+  "children" : [ {
+    "name" : "testcases.testcases_IU_side",
+    "children" : [ {
+      "name" : "test_profile",
+      "children" : [ {
+        "name" : "test_user_profile[get_mylogindata0]",
+        "uid" : "1445bd7468af511f",
+        "parentUid" : "18694c130d83f95b08d2ae80baa25680",
+        "status" : "passed",
+        "time" : {
+          "start" : 1716234256917,
+          "stop" : 1716234386557,
+          "duration" : 129640
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ "('qa_automation83', 'Admin@12345')" ]
+      } ],
+      "uid" : "18694c130d83f95b08d2ae80baa25680"
+    }, {
+      "name" : "test_certificates",
+      "children" : [ {
+        "name" : "test_certificates[get_mylogindata0]",
+        "uid" : "3c4f601c567526aa",
+        "parentUid" : "21c8e3b7e9294e2e2428aa9d9ce4aeaa",
+        "status" : "passed",
+        "time" : {
+          "start" : 1716235369290,
+          "stop" : 1716235487674,
+          "duration" : 118384
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ "('qa_automation83', 'Admin@12345')" ]
+      } ],
+      "uid" : "21c8e3b7e9294e2e2428aa9d9ce4aeaa"
+    }, {
+      "name" : "test_change_password",
+      "children" : [ {
+        "name" : "test_change_password[get_mylogindata0]",
+        "uid" : "ee7ea138d209706b",
+        "parentUid" : "b22b97763b516b10ab97b2e69388ebf3",
+        "status" : "passed",
+        "time" : {
+          "start" : 1716235557172,
+          "stop" : 1716235932350,
+          "duration" : 375178
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ "('qa_automation83', 'Admin@12345')" ]
+      } ],
+      "uid" : "b22b97763b516b10ab97b2e69388ebf3"
+    }, {
+      "name" : "test_courses",
+      "children" : [ {
+        "name" : "test_courses[get_mylogindata0]",
+        "uid" : "35417e7490727cb0",
+        "parentUid" : "d6ea6e6d492f8d850e04fb0493448da1",
+        "status" : "passed",
+        "time" : {
+          "start" : 1716237028077,
+          "stop" : 1716237364332,
+          "duration" : 336255
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ "('qa_automation83', 'Admin@12345')" ]
+      }, {
+        "name" : "test_courses[get_mylogindata0]",
+        "uid" : "4b57a13c33e7acdb",
+        "parentUid" : "d6ea6e6d492f8d850e04fb0493448da1",
+        "status" : "passed",
+        "time" : {
+          "start" : 1717261920075,
+          "stop" : 1717262128546,
+          "duration" : 208471
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ "('qa_automation91', 'Admin@12345')" ]
+      } ],
+      "uid" : "d6ea6e6d492f8d850e04fb0493448da1"
+    }, {
+      "name" : "test_events",
+      "children" : [ {
+        "name" : "test_events[get_mylogindata0]",
+        "uid" : "7a29314d4c2d3c7f",
+        "parentUid" : "f5a64a9c706a3ca1a4a09815db719301",
+        "status" : "passed",
+        "time" : {
+          "start" : 1716237742227,
+          "stop" : 1716237872783,
+          "duration" : 130556
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ "('qa_automation83', 'Admin@12345')" ]
+      } ],
+      "uid" : "f5a64a9c706a3ca1a4a09815db719301"
+    }, {
+      "name" : "test_identity_verification",
+      "children" : [ {
+        "name" : "test_verification[get_mylogindata0]",
+        "uid" : "6967907720b6c4c4",
+        "parentUid" : "0939f334b48541d97b29d289d44ea9c5",
+        "status" : "broken",
+        "time" : {
+          "start" : 1716237965836,
+          "stop" : 1716238137744,
+          "duration" : 171908
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ "('qa_automation83', 'Admin@12345')" ]
+      } ],
+      "uid" : "0939f334b48541d97b29d289d44ea9c5"
+    }, {
+      "name" : "test_purchases",
+      "children" : [ {
+        "name" : "test_purchases[get_mylogindata0]",
+        "uid" : "8dfac983842256ed",
+        "parentUid" : "37b841a576b4751e886034cc16041f13",
+        "status" : "passed",
+        "time" : {
+          "start" : 1716238180796,
+          "stop" : 1716238299274,
+          "duration" : 118478
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ "('qa_automation83', 'Admin@12345')" ]
+      } ],
+      "uid" : "37b841a576b4751e886034cc16041f13"
+    }, {
+      "name" : "test_support",
+      "children" : [ {
+        "name" : "test_support[get_mylogindata0]",
+        "uid" : "79825debbe2ccf5c",
+        "parentUid" : "06cc8a8b3e00af037bacd4dd5eecae5c",
+        "status" : "passed",
+        "time" : {
+          "start" : 1716238498984,
+          "stop" : 1716238710967,
+          "duration" : 211983
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ "('qa_automation83', 'Admin@12345')" ]
+      } ],
+      "uid" : "06cc8a8b3e00af037bacd4dd5eecae5c"
+    }, {
+      "name" : "test_cards",
+      "children" : [ {
+        "name" : "test_cards[get_mylogindata0]",
+        "uid" : "5dbe7b9b171c86fe",
+        "parentUid" : "bcf1adf0ee1cdfca6fb1608be5f0a147",
+        "status" : "failed",
+        "time" : {
+          "start" : 1716471150125,
+          "stop" : 1716471393496,
+          "duration" : 243371
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ "('qa_automation83', 'Admin@12345')" ]
+      } ],
+      "uid" : "bcf1adf0ee1cdfca6fb1608be5f0a147"
+    }, {
+      "name" : "testcases_regression_IU_side.test_regression_complete_flow",
+      "children" : [ {
+        "name" : "test_signup_process",
+        "uid" : "32fe882e91f9b8cd",
+        "parentUid" : "2bf2dbcb5186b68afc8a9d45f8733208",
+        "status" : "passed",
+        "time" : {
+          "start" : 1717273127960,
+          "stop" : 1717273189275,
+          "duration" : 61315
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "test_signup_authentication",
+        "uid" : "1a57fcf3f08a6bf4",
+        "parentUid" : "2bf2dbcb5186b68afc8a9d45f8733208",
+        "status" : "passed",
+        "time" : {
+          "start" : 1717273189278,
+          "stop" : 1717273252059,
+          "duration" : 62781
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "test_my_login",
+        "uid" : "cf4096513a74180e",
+        "parentUid" : "2bf2dbcb5186b68afc8a9d45f8733208",
+        "status" : "passed",
+        "time" : {
+          "start" : 1717273252060,
+          "stop" : 1717273309688,
+          "duration" : 57628
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "test_my_profile",
+        "uid" : "5ff93131ff7e4a42",
+        "parentUid" : "2bf2dbcb5186b68afc8a9d45f8733208",
+        "status" : "passed",
+        "time" : {
+          "start" : 1717273309689,
+          "stop" : 1717273322585,
+          "duration" : 12896
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "test_my_cards",
+        "uid" : "a44406606e663e24",
+        "parentUid" : "2bf2dbcb5186b68afc8a9d45f8733208",
+        "status" : "passed",
+        "time" : {
+          "start" : 1717273322587,
+          "stop" : 1717273401335,
+          "duration" : 78748
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "test_my_identity_verification",
+        "uid" : "c1249dc687281ef9",
+        "parentUid" : "2bf2dbcb5186b68afc8a9d45f8733208",
+        "status" : "passed",
+        "time" : {
+          "start" : 1717273401353,
+          "stop" : 1717273448385,
+          "duration" : 47032
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "test_my_certificates",
+        "uid" : "98c2d5d40de21cac",
+        "parentUid" : "2bf2dbcb5186b68afc8a9d45f8733208",
+        "status" : "passed",
+        "time" : {
+          "start" : 1717273448387,
+          "stop" : 1717273455522,
+          "duration" : 7135
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "test_my_purchases",
+        "uid" : "f6e9006b3ed49e5",
+        "parentUid" : "2bf2dbcb5186b68afc8a9d45f8733208",
+        "status" : "passed",
+        "time" : {
+          "start" : 1717273455523,
+          "stop" : 1717273462660,
+          "duration" : 7137
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "test_change_password",
+        "uid" : "d7df6f25f6b00395",
+        "parentUid" : "2bf2dbcb5186b68afc8a9d45f8733208",
+        "status" : "passed",
+        "time" : {
+          "start" : 1717273462662,
+          "stop" : 1717273704419,
+          "duration" : 241757
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "test_my_courses",
+        "uid" : "930cf09534b6301e",
+        "parentUid" : "2bf2dbcb5186b68afc8a9d45f8733208",
+        "status" : "passed",
+        "time" : {
+          "start" : 1717273704421,
+          "stop" : 1717273890491,
+          "duration" : 186070
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "test_my_books",
+        "uid" : "50e320f7ed700353",
+        "parentUid" : "2bf2dbcb5186b68afc8a9d45f8733208",
+        "status" : "passed",
+        "time" : {
+          "start" : 1717273890493,
+          "stop" : 1717273928275,
+          "duration" : 37782
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "test_my_events",
+        "uid" : "16e1615d5d782c06",
+        "parentUid" : "2bf2dbcb5186b68afc8a9d45f8733208",
+        "status" : "passed",
+        "time" : {
+          "start" : 1717273928276,
+          "stop" : 1717274035192,
+          "duration" : 106916
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "test_my_support",
+        "uid" : "101f1d31b6bf7b6f",
+        "parentUid" : "2bf2dbcb5186b68afc8a9d45f8733208",
+        "status" : "passed",
+        "time" : {
+          "start" : 1717274035193,
+          "stop" : 1717274137592,
+          "duration" : 102399
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ ]
+      } ],
+      "uid" : "testcases_regression_IU_side.test_regression_complete_flow"
+    } ],
+    "uid" : "testcases.testcases_IU_side"
+  }, {
+    "name" : "test_user_profile[get_mylogindata0]",
+    "uid" : "a49c7a4718582663",
+    "parentUid" : "83edc06c07f9ae9e47eb6dd1b683e4e2",
+    "status" : "skipped",
+    "time" : {
+      "start" : 1716234803698,
+      "stop" : 1716234803698,
+      "duration" : 0
+    },
+    "flaky" : false,
+    "newFailed" : false,
+    "parameters" : [ "('qa_automation83', 'Admin@12345')" ]
+  }, {
+    "name" : "test_my_courses",
+    "uid" : "287aec709ff2e934",
+    "parentUid" : "83edc06c07f9ae9e47eb6dd1b683e4e2",
+    "status" : "passed",
+    "time" : {
+      "start" : 1716239816056,
+      "stop" : 1716239816243,
+      "duration" : 187
+    },
+    "flaky" : false,
+    "newFailed" : false,
+    "parameters" : [ ]
+  }, {
+    "name" : "test_my_courses",
+    "uid" : "61230db6d75b0e84",
+    "parentUid" : "83edc06c07f9ae9e47eb6dd1b683e4e2",
+    "status" : "passed",
+    "time" : {
+      "start" : 1716240482592,
+      "stop" : 1716240557956,
+      "duration" : 75364
+    },
+    "flaky" : false,
+    "newFailed" : false,
+    "parameters" : [ ]
+  }, {
+    "name" : "test_change_password",
+    "uid" : "d712bec200049e2e",
+    "parentUid" : "83edc06c07f9ae9e47eb6dd1b683e4e2",
+    "status" : "passed",
+    "time" : {
+      "start" : 1716243194377,
+      "stop" : 1716243433392,
+      "duration" : 239015
+    },
+    "flaky" : false,
+    "newFailed" : false,
+    "parameters" : [ ]
+  }, {
+    "name" : "test_my_login",
+    "uid" : "c0e760354722d1b6",
+    "parentUid" : "83edc06c07f9ae9e47eb6dd1b683e4e2",
+    "status" : "passed",
+    "time" : {
+      "start" : 1716243525685,
+      "stop" : 1716243527728,
+      "duration" : 2043
+    },
+    "flaky" : false,
+    "newFailed" : false,
+    "parameters" : [ ]
+  }, {
+    "name" : "test_my_cards",
+    "uid" : "5ff69f12e658fd47",
+    "parentUid" : "83edc06c07f9ae9e47eb6dd1b683e4e2",
+    "status" : "passed",
+    "time" : {
+      "start" : 1716243668814,
+      "stop" : 1716243676104,
+      "duration" : 7290
+    },
+    "flaky" : false,
+    "newFailed" : false,
+    "parameters" : [ ]
+  }, {
+    "name" : "test_change_password",
+    "uid" : "ca4d4ec3c9fc8623",
+    "parentUid" : "83edc06c07f9ae9e47eb6dd1b683e4e2",
+    "status" : "passed",
+    "time" : {
+      "start" : 1716244024681,
+      "stop" : 1716244186492,
+      "duration" : 161811
+    },
+    "flaky" : false,
+    "newFailed" : false,
+    "parameters" : [ ]
+  }, {
+    "name" : "test_signup_authentication",
+    "uid" : "580b5246adb71d59",
+    "parentUid" : "83edc06c07f9ae9e47eb6dd1b683e4e2",
+    "status" : "passed",
+    "time" : {
+      "start" : 1716244275471,
+      "stop" : 1716244309872,
+      "duration" : 34401
+    },
+    "flaky" : false,
+    "newFailed" : false,
+    "parameters" : [ ]
+  }, {
+    "name" : "test_cards[get_mylogindata0]",
+    "uid" : "82bef634f71a9812",
+    "parentUid" : "83edc06c07f9ae9e47eb6dd1b683e4e2",
+    "status" : "passed",
+    "time" : {
+      "start" : 1716470988947,
+      "stop" : 1716471141316,
+      "duration" : 152369
+    },
+    "flaky" : false,
+    "newFailed" : false,
+    "parameters" : [ "('qa_automation83', 'Admin@12345')" ]
+  }, {
+    "name" : "test_cards[get_mylogindata0]",
+    "uid" : "d42cee87d8c578fc",
+    "parentUid" : "83edc06c07f9ae9e47eb6dd1b683e4e2",
+    "status" : "skipped",
+    "time" : {
+      "start" : 1716913626058,
+      "stop" : 1716913626058,
+      "duration" : 0
+    },
+    "flaky" : false,
+    "newFailed" : false,
+    "parameters" : [ "('qa_automation83', 'Admin@12345')" ]
+  }, {
+    "name" : "test_cards[get_mylogindata0]",
+    "uid" : "20f5269f234a1976",
+    "parentUid" : "83edc06c07f9ae9e47eb6dd1b683e4e2",
+    "status" : "skipped",
+    "time" : {
+      "start" : 1716913646229,
+      "stop" : 1716913646229,
+      "duration" : 0
+    },
+    "flaky" : false,
+    "newFailed" : false,
+    "parameters" : [ "('qa_automation83', 'Admin@12345')" ]
+  }, {
+    "name" : "test_my_cards",
+    "uid" : "67a91bc785daabd5",
+    "parentUid" : "83edc06c07f9ae9e47eb6dd1b683e4e2",
+    "status" : "passed",
+    "time" : {
+      "start" : 1716913812738,
+      "stop" : 1716913823840,
+      "duration" : 11102
+    },
+    "flaky" : false,
+    "newFailed" : false,
+    "parameters" : [ ]
+  }, {
+    "name" : "test_cards[get_mylogindata0]",
+    "uid" : "b34ecca1ef357757",
+    "parentUid" : "83edc06c07f9ae9e47eb6dd1b683e4e2",
+    "status" : "skipped",
+    "time" : {
+      "start" : 1716913827237,
+      "stop" : 1716913827237,
+      "duration" : 0
+    },
+    "flaky" : false,
+    "newFailed" : false,
+    "parameters" : [ "('qa_automation83', 'Admin@12345')" ]
+  }, {
+    "name" : "test_cards[get_mylogindata0]",
+    "uid" : "54a6697c4804b065",
+    "parentUid" : "83edc06c07f9ae9e47eb6dd1b683e4e2",
+    "status" : "passed",
+    "time" : {
+      "start" : 1716914025283,
+      "stop" : 1716914058828,
+      "duration" : 33545
+    },
+    "flaky" : false,
+    "newFailed" : false,
+    "parameters" : [ "('qa_automation83', 'Admin@12345')" ]
+  }, {
+    "name" : "test_events[get_mylogindata0]",
+    "uid" : "ba963b0bf4cc0c65",
+    "parentUid" : "83edc06c07f9ae9e47eb6dd1b683e4e2",
+    "status" : "skipped",
+    "time" : {
+      "start" : 1716918655058,
+      "stop" : 1716918655058,
+      "duration" : 0
+    },
+    "flaky" : false,
+    "newFailed" : false,
+    "parameters" : [ "('qa_automation83', 'Admin@12345')" ]
+  }, {
+    "name" : "test_support[get_mylogindata0]",
+    "uid" : "18b515aef30ac96e",
+    "parentUid" : "83edc06c07f9ae9e47eb6dd1b683e4e2",
+    "status" : "skipped",
+    "time" : {
+      "start" : 1717251053659,
+      "stop" : 1717251053659,
+      "duration" : 0
+    },
+    "flaky" : false,
+    "newFailed" : false,
+    "parameters" : [ "('qa_automation83', 'Admin@12345')" ]
+  }, {
+    "name" : "test_my_events",
+    "uid" : "9e59a45bd64d1c6",
+    "parentUid" : "83edc06c07f9ae9e47eb6dd1b683e4e2",
+    "status" : "passed",
+    "time" : {
+      "start" : 1717257373835,
+      "stop" : 1717257388345,
+      "duration" : 14510
+    },
+    "flaky" : false,
+    "newFailed" : false,
+    "parameters" : [ ]
+  }, {
+    "name" : "test_signup_authentication",
+    "uid" : "7015ae4c7980f864",
+    "parentUid" : "83edc06c07f9ae9e47eb6dd1b683e4e2",
+    "status" : "passed",
+    "time" : {
+      "start" : 1717257456693,
+      "stop" : 1717257456698,
+      "duration" : 5
+    },
+    "flaky" : false,
+    "newFailed" : false,
+    "parameters" : [ ]
+  }, {
+    "name" : "test_my_cards",
+    "uid" : "3460c09b9021d5c8",
+    "parentUid" : "83edc06c07f9ae9e47eb6dd1b683e4e2",
+    "status" : "passed",
+    "time" : {
+      "start" : 1717257614308,
+      "stop" : 1717257629982,
+      "duration" : 15674
+    },
+    "flaky" : false,
+    "newFailed" : false,
+    "parameters" : [ ]
+  }, {
+    "name" : "test_my_login",
+    "uid" : "b44a359e889c2953",
+    "parentUid" : "83edc06c07f9ae9e47eb6dd1b683e4e2",
+    "status" : "passed",
+    "time" : {
+      "start" : 1717257736401,
+      "stop" : 1717257736451,
+      "duration" : 50
+    },
+    "flaky" : false,
+    "newFailed" : false,
+    "parameters" : [ ]
+  }, {
+    "name" : "test_my_support",
+    "uid" : "450ca793204f73bf",
+    "parentUid" : "83edc06c07f9ae9e47eb6dd1b683e4e2",
+    "status" : "passed",
+    "time" : {
+      "start" : 1717259790390,
+      "stop" : 1717259791438,
+      "duration" : 1048
+    },
+    "flaky" : false,
+    "newFailed" : false,
+    "parameters" : [ ]
+  }, {
+    "name" : "test_courses[get_mylogindata0]",
+    "uid" : "1aa1be37667c11c7",
+    "parentUid" : "83edc06c07f9ae9e47eb6dd1b683e4e2",
+    "status" : "passed",
+    "time" : {
+      "start" : 1717259847655,
+      "stop" : 1717260112790,
+      "duration" : 265135
+    },
+    "flaky" : false,
+    "newFailed" : false,
+    "parameters" : [ "('qa_automation83', 'Admin@12345')" ]
+  }, {
+    "name" : "test_courses[get_mylogindata0]",
+    "uid" : "d99cc68d3ce5478",
+    "parentUid" : "83edc06c07f9ae9e47eb6dd1b683e4e2",
+    "status" : "passed",
+    "time" : {
+      "start" : 1717262189815,
+      "stop" : 1717262198524,
+      "duration" : 8709
+    },
+    "flaky" : false,
+    "newFailed" : false,
+    "parameters" : [ "('qa_automation91', 'Admin@12345')" ]
+  }, {
+    "name" : "test_my_support",
+    "uid" : "9fae2a490d5bd8fe",
+    "parentUid" : "83edc06c07f9ae9e47eb6dd1b683e4e2",
+    "status" : "passed",
+    "time" : {
+      "start" : 1717270772505,
+      "stop" : 1717270773000,
+      "duration" : 495
+    },
+    "flaky" : false,
+    "newFailed" : false,
+    "parameters" : [ ]
+  } ],
+  "name" : "packages"
+}

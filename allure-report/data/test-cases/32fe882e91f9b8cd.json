@@ -1,0 +1,252 @@
+{
+  "uid" : "32fe882e91f9b8cd",
+  "name" : "test_signup_process",
+  "fullName" : "testcases.testcases_IU_side.testcases_regression_IU_side.test_regression_complete_flow.TestRegressionSignUp#test_signup_process",
+  "historyId" : "a67700a246bbd465f7da5a1b97be30f6",
+  "time" : {
+    "start" : 1717273127960,
+    "stop" : 1717273189275,
+    "duration" : 61315
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "beforeStages" : [ {
+    "name" : "my_setup",
+    "time" : {
+      "start" : 1717273118564,
+      "stop" : 1717273127960,
+      "duration" : 9396
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "hasContent" : false
+  } ],
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "tag",
+    "value" : "@pytest.mark.usefixtures('my_setup')"
+  }, {
+    "name" : "parentSuite",
+    "value" : "testcases.testcases_IU_side.testcases_regression_IU_side"
+  }, {
+    "name" : "suite",
+    "value" : "test_regression_complete_flow"
+  }, {
+    "name" : "subSuite",
+    "value" : "TestRegressionSignUp"
+  }, {
+    "name" : "host",
+    "value" : "macs-MacBook-Pro-2.local"
+  }, {
+    "name" : "thread",
+    "value" : "11432-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "testcases.testcases_IU_side.testcases_regression_IU_side.test_regression_complete_flow"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ {
+      "uid" : "45fe4d9eed734440",
+      "status" : "passed",
+      "time" : {
+        "start" : 1717269282830,
+        "stop" : 1717269344234,
+        "duration" : 61404
+      }
+    }, {
+      "uid" : "e4f31a67e97536ff",
+      "status" : "passed",
+      "time" : {
+        "start" : 1717262239950,
+        "stop" : 1717262302626,
+        "duration" : 62676
+      }
+    }, {
+      "uid" : "7c107b0cab3aef70",
+      "status" : "passed",
+      "time" : {
+        "start" : 1717259009476,
+        "stop" : 1717259070731,
+        "duration" : 61255
+      }
+    }, {
+      "uid" : "358544fa06e6b43f",
+      "status" : "passed",
+      "time" : {
+        "start" : 1717258257472,
+        "stop" : 1717258318931,
+        "duration" : 61459
+      }
+    }, {
+      "uid" : "9acee02eb2adca3a",
+      "status" : "passed",
+      "time" : {
+        "start" : 1717257785188,
+        "stop" : 1717257846455,
+        "duration" : 61267
+      }
+    }, {
+      "uid" : "60e8e57e0ce164bb",
+      "status" : "broken",
+      "statusDetails" : "urllib3.exceptions.ProtocolError: ('Connection aborted.', ConnectionResetError(54, 'Connection reset by peer'))",
+      "time" : {
+        "start" : 1717257721924,
+        "stop" : 1717257735954,
+        "duration" : 14030
+      }
+    }, {
+      "uid" : "2416c04f01d3cdb7",
+      "status" : "passed",
+      "time" : {
+        "start" : 1717257504622,
+        "stop" : 1717257567259,
+        "duration" : 62637
+      }
+    }, {
+      "uid" : "ca42612d5f65b7c2",
+      "status" : "broken",
+      "statusDetails" : "urllib3.exceptions.ProtocolError: ('Connection aborted.', ConnectionResetError(54, 'Connection reset by peer'))",
+      "time" : {
+        "start" : 1717257450237,
+        "stop" : 1717257456374,
+        "duration" : 6137
+      }
+    }, {
+      "uid" : "1e90673696929e25",
+      "status" : "passed",
+      "time" : {
+        "start" : 1717257089713,
+        "stop" : 1717257151428,
+        "duration" : 61715
+      }
+    }, {
+      "uid" : "4f27fadd2dd03ef1",
+      "status" : "passed",
+      "time" : {
+        "start" : 1716914094113,
+        "stop" : 1716914154891,
+        "duration" : 60778
+      }
+    }, {
+      "uid" : "3bfeb8a3f62dd7b8",
+      "status" : "passed",
+      "time" : {
+        "start" : 1716913685012,
+        "stop" : 1716913745978,
+        "duration" : 60966
+      }
+    }, {
+      "uid" : "a25bbaae695b8884",
+      "status" : "passed",
+      "time" : {
+        "start" : 1716244367290,
+        "stop" : 1716244428279,
+        "duration" : 60989
+      }
+    }, {
+      "uid" : "507740452eba7943",
+      "status" : "passed",
+      "time" : {
+        "start" : 1716244214346,
+        "stop" : 1716244275468,
+        "duration" : 61122
+      }
+    }, {
+      "uid" : "6b53299b0c1bae25",
+      "status" : "passed",
+      "time" : {
+        "start" : 1716243688557,
+        "stop" : 1716243760223,
+        "duration" : 71666
+      }
+    }, {
+      "uid" : "ac85907a4816d52d",
+      "status" : "passed",
+      "time" : {
+        "start" : 1716243538754,
+        "stop" : 1716243599966,
+        "duration" : 61212
+      }
+    }, {
+      "uid" : "eba0a5d0e59f8130",
+      "status" : "passed",
+      "time" : {
+        "start" : 1716243460565,
+        "stop" : 1716243521690,
+        "duration" : 61125
+      }
+    }, {
+      "uid" : "98b2ef6a98485d7c",
+      "status" : "passed",
+      "time" : {
+        "start" : 1716242851901,
+        "stop" : 1716242912918,
+        "duration" : 61017
+      }
+    }, {
+      "uid" : "d829b0f55295fdbf",
+      "status" : "passed",
+      "time" : {
+        "start" : 1716241932753,
+        "stop" : 1716241994430,
+        "duration" : 61677
+      }
+    }, {
+      "uid" : "df700b3017c24c3",
+      "status" : "passed",
+      "time" : {
+        "start" : 1716240580197,
+        "stop" : 1716240641221,
+        "duration" : 61024
+      }
+    }, {
+      "uid" : "e553d46ed490418e",
+      "status" : "passed",
+      "time" : {
+        "start" : 1716239840060,
+        "stop" : 1716239906368,
+        "duration" : 66308
+      }
+    }, {
+      "uid" : "fa43fe96bde4d131",
+      "status" : "passed",
+      "time" : {
+        "start" : 1716239413604,
+        "stop" : 1716239474694,
+        "duration" : 61090
+      }
+    }, {
+      "uid" : "46404bcbcd7efa05",
+      "status" : "passed",
+      "time" : {
+        "start" : 1716238771934,
+        "stop" : 1716238832836,
+        "duration" : 60902
+      }
+    } ],
+    "categories" : [ ],
+    "tags" : [ "@pytest.mark.usefixtures('my_setup')" ]
+  },
+  "source" : "32fe882e91f9b8cd.json",
+  "parameterValues" : [ ]
+}

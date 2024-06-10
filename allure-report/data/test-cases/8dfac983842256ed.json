@@ -1,0 +1,108 @@
+{
+  "uid" : "8dfac983842256ed",
+  "name" : "test_purchases[get_mylogindata0]",
+  "fullName" : "testcases.testcases_IU_side.test_purchases.TestPurchases#test_purchases",
+  "historyId" : "f622045edce3f3c0e6acbd8e87d756f1",
+  "time" : {
+    "start" : 1716238180796,
+    "stop" : 1716238299274,
+    "duration" : 118478
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "beforeStages" : [ {
+    "name" : "get_mylogindata",
+    "time" : {
+      "start" : 1716238180793,
+      "stop" : 1716238180793,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "hasContent" : false
+  }, {
+    "name" : "my_setup",
+    "time" : {
+      "start" : 1716238171513,
+      "stop" : 1716238180792,
+      "duration" : 9279
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "hasContent" : false
+  } ],
+  "testStage" : {
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ {
+      "uid" : "66e897494010dc4b",
+      "name" : "log",
+      "source" : "66e897494010dc4b.txt",
+      "type" : "text/plain",
+      "size" : 56
+    } ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "attachmentsCount" : 1,
+    "shouldDisplayMessage" : false,
+    "hasContent" : true
+  },
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "tag",
+    "value" : "@pytest.mark.usefixtures('my_setup')"
+  }, {
+    "name" : "parentSuite",
+    "value" : "testcases.testcases_IU_side"
+  }, {
+    "name" : "suite",
+    "value" : "test_purchases"
+  }, {
+    "name" : "subSuite",
+    "value" : "TestPurchases"
+  }, {
+    "name" : "host",
+    "value" : "macs-MacBook-Pro-2.local"
+  }, {
+    "name" : "thread",
+    "value" : "12209-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "testcases.testcases_IU_side.test_purchases"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ {
+    "name" : "get_mylogindata",
+    "value" : "('qa_automation83', 'Admin@12345')"
+  } ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ "@pytest.mark.usefixtures('my_setup')" ]
+  },
+  "source" : "8dfac983842256ed.json",
+  "parameterValues" : [ "('qa_automation83', 'Admin@12345')" ]
+}

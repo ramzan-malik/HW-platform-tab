@@ -1,0 +1,1 @@
+{"name": "test_courses[get_mylogindata0]", "status": "passed", "parameters": [{"name": "get_mylogindata", "value": "('qa_automation83', 'Admin@12345')"}], "start": 1717259847655, "stop": 1717260112790, "uuid": "615de4a3-ab86-41c7-85a4-6b52232437de", "testCaseId": "8742c781ca1561d75f1340a4023b4dcb", "fullName": "testcases.testcases_IU_side.test_courses.TestCourses#test_courses"}

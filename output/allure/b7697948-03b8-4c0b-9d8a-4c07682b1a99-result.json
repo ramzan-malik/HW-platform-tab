@@ -1,0 +1,1 @@
+{"name": "test_cards[get_mylogindata0]", "status": "skipped", "parameters": [{"name": "get_mylogindata", "value": "('qa_automation83', 'Admin@12345')"}], "start": 1716913626058, "stop": 1716913626058, "uuid": "f3b67ea8-3e27-47b7-a8db-3b88bcc2388c", "testCaseId": "af6073bb4da4353693691ddc1263dcf5", "fullName": "testcases.testcases_IU_side.test_cards.TestCards#test_cards"}

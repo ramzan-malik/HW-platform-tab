@@ -1,0 +1,26 @@
+{
+  "total" : 26,
+  "items" : [ {
+    "uid" : "0f1f8d05af8f570125e9b476928bb4d1",
+    "name" : "testcases.testcases_IU_side",
+    "statistic" : {
+      "failed" : 1,
+      "broken" : 1,
+      "skipped" : 0,
+      "passed" : 8,
+      "unknown" : 0,
+      "total" : 10
+    }
+  }, {
+    "uid" : "34fb93886a2d073ac1ea97cb890158f5",
+    "name" : "testcases.testcases_IU_side.testcases_regression_IU_side",
+    "statistic" : {
+      "failed" : 0,
+      "broken" : 0,
+      "skipped" : 0,
+      "passed" : 13,
+      "unknown" : 0,
+      "total" : 13
+    }
+  } ]
+}

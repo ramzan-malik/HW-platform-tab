@@ -1,0 +1,1 @@
+{"name": "test_support[get_mylogindata0]", "status": "skipped", "parameters": [{"name": "get_mylogindata", "value": "('qa_automation83', 'Admin@12345')"}], "start": 1717251053659, "stop": 1717251053659, "uuid": "863cb0a7-d993-48e9-a4d1-b150ef95638f", "testCaseId": "656a3c14d0c55abdde7cb4e3dba1f6af", "fullName": "testcases.testcases_IU_side.test_support.TestSupport#test_support"}

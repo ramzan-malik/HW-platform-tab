@@ -1,0 +1,63 @@
+{
+  "uid" : "1aa1be37667c11c7",
+  "name" : "test_courses[get_mylogindata0]",
+  "fullName" : "testcases.testcases_IU_side.test_courses.TestCourses#test_courses",
+  "time" : {
+    "start" : 1717259847655,
+    "stop" : 1717260112790,
+    "duration" : 265135
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "beforeStages" : [ {
+    "name" : "my_setup",
+    "time" : {
+      "start" : 1717259841770,
+      "stop" : 1717259847653,
+      "duration" : 5883
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "hasContent" : false
+  }, {
+    "name" : "get_mylogindata",
+    "time" : {
+      "start" : 1717259847653,
+      "stop" : 1717259847654,
+      "duration" : 1
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "hasContent" : false
+  } ],
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ {
+    "name" : "get_mylogindata",
+    "value" : "('qa_automation83', 'Admin@12345')"
+  } ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "1aa1be37667c11c7.json",
+  "parameterValues" : [ "('qa_automation83', 'Admin@12345')" ]
+}

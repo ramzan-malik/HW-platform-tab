@@ -1,0 +1,200 @@
+{
+  "uid" : "c1249dc687281ef9",
+  "name" : "test_my_identity_verification",
+  "fullName" : "testcases.testcases_IU_side.testcases_regression_IU_side.test_regression_complete_flow.TestRegressionSignUp#test_my_identity_verification",
+  "historyId" : "15cb72e275b2233ca37ea8b87f5819e6",
+  "time" : {
+    "start" : 1717273401353,
+    "stop" : 1717273448385,
+    "duration" : 47032
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "beforeStages" : [ {
+    "name" : "my_setup",
+    "time" : {
+      "start" : 1717273118564,
+      "stop" : 1717273127960,
+      "duration" : 9396
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "hasContent" : false
+  } ],
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "tag",
+    "value" : "@pytest.mark.usefixtures('my_setup')"
+  }, {
+    "name" : "parentSuite",
+    "value" : "testcases.testcases_IU_side.testcases_regression_IU_side"
+  }, {
+    "name" : "suite",
+    "value" : "test_regression_complete_flow"
+  }, {
+    "name" : "subSuite",
+    "value" : "TestRegressionSignUp"
+  }, {
+    "name" : "host",
+    "value" : "macs-MacBook-Pro-2.local"
+  }, {
+    "name" : "thread",
+    "value" : "11432-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "testcases.testcases_IU_side.testcases_regression_IU_side.test_regression_complete_flow"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ {
+      "uid" : "47a304dbefb91d9e",
+      "status" : "passed",
+      "time" : {
+        "start" : 1717269542102,
+        "stop" : 1717269586706,
+        "duration" : 44604
+      }
+    }, {
+      "uid" : "5575d8dc8b0cd025",
+      "status" : "failed",
+      "statusDetails" : "Failed:  An Exception Occurred: Message: disconnected: not connected to DevTools\n  (failed to check if window was closed: disconnected: not connected to DevTools)\n  (Session info: chrome=125.0.6422.113)\nStacktrace:\n0   chromedriver                        0x0000000101aae6b8 chromedriver + 6149816\n1   chromedriver                        0x0000000101aa5cda chromedriver + 6114522\n2   chromedriver                        0x0000000101532d5c chromedriver + 400732\n3   chromedriver                        0x0000000101518646 chromedriver + 292422\n4   chromedriver                        0x0000000101518533 chromedriver + 292147\n5   chromedriver                        0x0000000101535172 chromedriver + 409970\n6   chromedriver                        0x00000001015c1abb chromedriver + 985787\n7   chromedriver                        0x00000001015a2a53 chromedriver + 858707\n8   chromedriver                        0x00000001015726d5 chromedriver + 661205\n9   chromedriver                        0x0000000101572f6e chromedriver + 663406\n10  chromedriver                        0x0000000101a6fcf0 chromedriver + 5893360\n11  chromedriver                        0x0000000101a754bc chromedriver + 5915836\n12  chromedriver                        0x0000000101a518b4 chromedriver + 5769396\n13  chromedriver                        0x0000000101a75f89 chromedriver + 5918601\n14  chromedriver                        0x0000000101a42ec4 chromedriver + 5709508\n15  chromedriver                        0x0000000101a96008 chromedriver + 6049800\n16  chromedriver                        0x0000000101a961c7 chromedriver + 6050247\n17  chromedriver                        0x0000000101aa588e chromedriver + 6113422\n18  libsystem_pthread.dylib             0x00007ff805d8618b _pthread_start + 99\n19  libsystem_pthread.dylib             0x00007ff805d81ae3 thread_start + 15",
+      "time" : {
+        "start" : 1717262431529,
+        "stop" : 1717262431532,
+        "duration" : 3
+      }
+    }, {
+      "uid" : "9b0d42ed092c87a4",
+      "status" : "passed",
+      "time" : {
+        "start" : 1717259255196,
+        "stop" : 1717259300798,
+        "duration" : 45602
+      }
+    }, {
+      "uid" : "1d9c93cb8bfd3d1",
+      "status" : "passed",
+      "time" : {
+        "start" : 1717258515120,
+        "stop" : 1717258563639,
+        "duration" : 48519
+      }
+    }, {
+      "uid" : "cbd21273a9a233bb",
+      "status" : "passed",
+      "time" : {
+        "start" : 1717258036432,
+        "stop" : 1717258082109,
+        "duration" : 45677
+      }
+    }, {
+      "uid" : "b22d1c67bd0e6a3",
+      "status" : "failed",
+      "statusDetails" : "Failed:  An Exception Occurred: Message: no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//span[@aria-label='Menu icon']\"}\n  (Session info: chrome=125.0.6422.113); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception\nStacktrace:\n0   chromedriver                        0x00000001029846b8 chromedriver + 6149816\n1   chromedriver                        0x000000010297bcda chromedriver + 6114522\n2   chromedriver                        0x0000000102408d5c chromedriver + 400732\n3   chromedriver                        0x0000000102455aa5 chromedriver + 715429\n4   chromedriver                        0x0000000102455bf1 chromedriver + 715761\n5   chromedriver                        0x000000010249add4 chromedriver + 998868\n6   chromedriver                        0x0000000102478cdd chromedriver + 859357\n7   chromedriver                        0x00000001024980db chromedriver + 987355\n8   chromedriver                        0x0000000102478a53 chromedriver + 858707\n9   chromedriver                        0x00000001024486d5 chromedriver + 661205\n10  chromedriver                        0x0000000102448f6e chromedriver + 663406\n11  chromedriver                        0x0000000102945cf0 chromedriver + 5893360\n12  chromedriver                        0x000000010294b4bc chromedriver + 5915836\n13  chromedriver                        0x00000001029278b4 chromedriver + 5769396\n14  chromedriver                        0x000000010294bf89 chromedriver + 5918601\n15  chromedriver                        0x0000000102918ec4 chromedriver + 5709508\n16  chromedriver                        0x000000010296c008 chromedriver + 6049800\n17  chromedriver                        0x000000010296c1c7 chromedriver + 6050247\n18  chromedriver                        0x000000010297b88e chromedriver + 6113422\n19  libsystem_pthread.dylib             0x00007ff805d8618b _pthread_start + 99\n20  libsystem_pthread.dylib             0x00007ff805d81ae3 thread_start + 15",
+      "time" : {
+        "start" : 1717257222441,
+        "stop" : 1717257247463,
+        "duration" : 25022
+      }
+    }, {
+      "uid" : "72c132c3db211387",
+      "status" : "failed",
+      "statusDetails" : "Failed:  An Exception Occurred: Message: no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\".//input[@id='file-upload']\"}\n  (Session info: chrome=125.0.6422.112); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception\nStacktrace:\n0   chromedriver                        0x00000001057976c8 chromedriver + 6149832\n1   chromedriver                        0x000000010578ecea chromedriver + 6114538\n2   chromedriver                        0x000000010521bd5c chromedriver + 400732\n3   chromedriver                        0x0000000105268aa5 chromedriver + 715429\n4   chromedriver                        0x0000000105268bf1 chromedriver + 715761\n5   chromedriver                        0x00000001052addd4 chromedriver + 998868\n6   chromedriver                        0x000000010528bcdd chromedriver + 859357\n7   chromedriver                        0x00000001052ab0db chromedriver + 987355\n8   chromedriver                        0x000000010528ba53 chromedriver + 858707\n9   chromedriver                        0x000000010525b6d5 chromedriver + 661205\n10  chromedriver                        0x000000010525bf6e chromedriver + 663406\n11  chromedriver                        0x0000000105758d00 chromedriver + 5893376\n12  chromedriver                        0x000000010575e4cc chromedriver + 5915852\n13  chromedriver                        0x000000010573a8c4 chromedriver + 5769412\n14  chromedriver                        0x000000010575ef99 chromedriver + 5918617\n15  chromedriver                        0x000000010572bed4 chromedriver + 5709524\n16  chromedriver                        0x000000010577f018 chromedriver + 6049816\n17  chromedriver                        0x000000010577f1d7 chromedriver + 6050263\n18  chromedriver                        0x000000010578e89e chromedriver + 6113438\n19  libsystem_pthread.dylib             0x00007ff80f6ff18b _pthread_start + 99\n20  libsystem_pthread.dylib             0x00007ff80f6faae3 thread_start + 15",
+      "time" : {
+        "start" : 1716914349733,
+        "stop" : 1716914410378,
+        "duration" : 60645
+      }
+    }, {
+      "uid" : "9dfad3fdccb157bb",
+      "status" : "passed",
+      "time" : {
+        "start" : 1716244624560,
+        "stop" : 1716244668948,
+        "duration" : 44388
+      }
+    }, {
+      "uid" : "3bcd2620487b2aca",
+      "status" : "failed",
+      "statusDetails" : "Failed:  An Exception Occurred: Message: element not interactable\n  (Session info: chrome=124.0.6367.209)\nStacktrace:\n0   chromedriver                        0x000000010bbdaa78 chromedriver + 5216888\n1   chromedriver                        0x000000010bbd26b3 chromedriver + 5183155\n2   chromedriver                        0x000000010b74436b chromedriver + 406379\n3   chromedriver                        0x000000010b79115a chromedriver + 721242\n4   chromedriver                        0x000000010b785009 chromedriver + 671753\n5   chromedriver                        0x000000010b7b2702 chromedriver + 857858\n6   chromedriver                        0x000000010b784998 chromedriver + 670104\n7   chromedriver                        0x000000010b7b28be chromedriver + 858302\n8   chromedriver                        0x000000010b7d16bf chromedriver + 984767\n9   chromedriver                        0x000000010b7b24a3 chromedriver + 857251\n10  chromedriver                        0x000000010b782fe3 chromedriver + 663523\n11  chromedriver                        0x000000010b78392e chromedriver + 665902\n12  chromedriver                        0x000000010bb98990 chromedriver + 4946320\n13  chromedriver                        0x000000010bb9ea44 chromedriver + 4971076\n14  chromedriver                        0x000000010bb7948e chromedriver + 4818062\n15  chromedriver                        0x000000010bb9f559 chromedriver + 4973913\n16  chromedriver                        0x000000010bb69714 chromedriver + 4753172\n17  chromedriver                        0x000000010bbc1c08 chromedriver + 5114888\n18  chromedriver                        0x000000010bbc1dc7 chromedriver + 5115335\n19  chromedriver                        0x000000010bbd22d3 chromedriver + 5182163\n20  libsystem_pthread.dylib             0x00007ff815cbc18b _pthread_start + 99\n21  libsystem_pthread.dylib             0x00007ff815cb7ae3 thread_start + 15",
+      "time" : {
+        "start" : 1716243963107,
+        "stop" : 1716243990241,
+        "duration" : 27134
+      }
+    }, {
+      "uid" : "85087dbb5b65a011",
+      "status" : "passed",
+      "time" : {
+        "start" : 1716243123402,
+        "stop" : 1716243180025,
+        "duration" : 56623
+      }
+    }, {
+      "uid" : "4b6af8565128cf40",
+      "status" : "passed",
+      "time" : {
+        "start" : 1716242167635,
+        "stop" : 1716242213601,
+        "duration" : 45966
+      }
+    }, {
+      "uid" : "31bb05570dc9d93",
+      "status" : "passed",
+      "time" : {
+        "start" : 1716240836470,
+        "stop" : 1716240891077,
+        "duration" : 54607
+      }
+    }, {
+      "uid" : "553cb8a025236ef2",
+      "status" : "failed",
+      "statusDetails" : "Failed:  An Exception Occurred: Message: element click intercepted: Element <a data-v-b6ed22d0=\"\" href=\"/iu/profile/verification\" class=\"d-block invisible-border text-decoration-none cursor-pointer py-1 my-1 col-6\">...</a> is not clickable at point (568, 26). Other element would receive the click: <div data-v-f1db5f9e=\"\" class=\"container-fluid px-3 px-lg-1\">...</div>\n  (Session info: chrome=124.0.6367.209)\nStacktrace:\n0   chromedriver                        0x000000010c86ca78 chromedriver + 5216888\n1   chromedriver                        0x000000010c8646b3 chromedriver + 5183155\n2   chromedriver                        0x000000010c3d6527 chromedriver + 406823\n3   chromedriver                        0x000000010c428cf3 chromedriver + 744691\n4   chromedriver                        0x000000010c426bc2 chromedriver + 736194\n5   chromedriver                        0x000000010c4245f7 chromedriver + 726519\n6   chromedriver                        0x000000010c4239c4 chromedriver + 723396\n7   chromedriver                        0x000000010c417009 chromedriver + 671753\n8   chromedriver                        0x000000010c444702 chromedriver + 857858\n9   chromedriver                        0x000000010c416998 chromedriver + 670104\n10  chromedriver                        0x000000010c4448be chromedriver + 858302\n11  chromedriver                        0x000000010c4636bf chromedriver + 984767\n12  chromedriver                        0x000000010c4444a3 chromedriver + 857251\n13  chromedriver                        0x000000010c414fe3 chromedriver + 663523\n14  chromedriver                        0x000000010c41592e chromedriver + 665902\n15  chromedriver                        0x000000010c82a990 chromedriver + 4946320\n16  chromedriver                        0x000000010c830a44 chromedriver + 4971076\n17  chromedriver                        0x000000010c80b48e chromedriver + 4818062\n18  chromedriver                        0x000000010c831559 chromedriver + 4973913\n19  chromedriver                        0x000000010c7fb714 chromedriver + 4753172\n20  chromedriver                        0x000000010c853c08 chromedriver + 5114888\n21  chromedriver                        0x000000010c853dc7 chromedriver + 5115335\n22  chromedriver                        0x000000010c8642d3 chromedriver + 5182163\n23  libsystem_pthread.dylib             0x00007ff815cbc18b _pthread_start + 99\n24  libsystem_pthread.dylib             0x00007ff815cb7ae3 thread_start + 15",
+      "time" : {
+        "start" : 1716240098709,
+        "stop" : 1716240103847,
+        "duration" : 5138
+      }
+    }, {
+      "uid" : "fae42270141033c3",
+      "status" : "passed",
+      "time" : {
+        "start" : 1716239647868,
+        "stop" : 1716239693267,
+        "duration" : 45399
+      }
+    }, {
+      "uid" : "a2e98aa8611ed35a",
+      "status" : "failed",
+      "statusDetails" : "Failed:  An Exception Occurred: Message: element click intercepted: Element <span data-v-f1db5f9e=\"\" aria-label=\"Menu icon\" role=\"img\" class=\"material-design-icon menu-icon\">...</span> is not clickable at point (31, 26). Other element would receive the click: <div data-v-9afab6b4=\"\" class=\"modal-wrapper\">...</div>\n  (Session info: chrome=124.0.6367.209)\nStacktrace:\n0   chromedriver                        0x0000000103990a78 chromedriver + 5216888\n1   chromedriver                        0x00000001039886b3 chromedriver + 5183155\n2   chromedriver                        0x00000001034fa527 chromedriver + 406823\n3   chromedriver                        0x000000010354ccf3 chromedriver + 744691\n4   chromedriver                        0x000000010354abc2 chromedriver + 736194\n5   chromedriver                        0x00000001035485f7 chromedriver + 726519\n6   chromedriver                        0x00000001035479c4 chromedriver + 723396\n7   chromedriver                        0x000000010353b009 chromedriver + 671753\n8   chromedriver                        0x0000000103568702 chromedriver + 857858\n9   chromedriver                        0x000000010353a998 chromedriver + 670104\n10  chromedriver                        0x00000001035688be chromedriver + 858302\n11  chromedriver                        0x00000001035876bf chromedriver + 984767\n12  chromedriver                        0x00000001035684a3 chromedriver + 857251\n13  chromedriver                        0x0000000103538fe3 chromedriver + 663523\n14  chromedriver                        0x000000010353992e chromedriver + 665902\n15  chromedriver                        0x000000010394e990 chromedriver + 4946320\n16  chromedriver                        0x0000000103954a44 chromedriver + 4971076\n17  chromedriver                        0x000000010392f48e chromedriver + 4818062\n18  chromedriver                        0x0000000103955559 chromedriver + 4973913\n19  chromedriver                        0x000000010391f714 chromedriver + 4753172\n20  chromedriver                        0x0000000103977c08 chromedriver + 5114888\n21  chromedriver                        0x0000000103977dc7 chromedriver + 5115335\n22  chromedriver                        0x00000001039882d3 chromedriver + 5182163\n23  libsystem_pthread.dylib             0x00007ff815cbc18b _pthread_start + 99\n24  libsystem_pthread.dylib             0x00007ff815cb7ae3 thread_start + 15",
+      "time" : {
+        "start" : 1716239068037,
+        "stop" : 1716239069127,
+        "duration" : 1090
+      }
+    } ],
+    "categories" : [ ],
+    "tags" : [ "@pytest.mark.usefixtures('my_setup')" ]
+  },
+  "source" : "c1249dc687281ef9.json",
+  "parameterValues" : [ ]
+}
