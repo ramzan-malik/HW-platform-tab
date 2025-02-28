@@ -1,1 +1,0 @@
-[32mINFO    [0m login_to_page:BaseClass.py:72 Hi there

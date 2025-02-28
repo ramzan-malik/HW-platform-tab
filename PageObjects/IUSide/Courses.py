@@ -13,7 +13,7 @@ class Courses:
     enrollcoursebtn4 = (By.XPATH, "(//span[contains(text(),'ENROLL NOW')])[1]")
     enrollcoursebtn3 = (By.XPATH, "(//span[contains(text(),'ENROLL NOW')])[2]")
 
-    enrollcoursebuybtn = (By.XPATH, "//button[contains(text(), 'Buy')]")
+    enrollcoursebuybtn = (By.XPATH, "//button[contains(text(), 'Add to cart')]")
     courselecturenotesselectall = (By.XPATH, "(//span[@class='checkbox-button__control'])[1]")
     courseaddtocartbtn = (By.XPATH, "//button[contains(., 'Add to cart')]")
     placeorderbtn = (By.XPATH, "//button[contains(., 'Place order')]")

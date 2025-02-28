@@ -91,8 +91,8 @@ class TestCourses(BaseClass):
             time.sleep(2)
             # course.course_lecture_notes_select_all().click()
             # time.sleep(1)
-            course.course_add_to_cart_btn().click()
-            time.sleep(3)
+            # course.course_add_to_cart_btn().click()
+            # time.sleep(3)
             course.cart_close().click()
             time.sleep(3)
 
