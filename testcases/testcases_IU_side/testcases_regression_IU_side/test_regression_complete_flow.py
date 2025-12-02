@@ -198,7 +198,7 @@ class TestRegressionSignUp(BaseClass):
         myevents.test_regression_events()
 
     def test_my_support(self):
-        print("Verifying landing page of Support Screen")
+        print("Verifying the landing page of Support Screen")
         mysupport = TestRegressionSupport(self.driver)
         mysupport.test_regression_support()
 
